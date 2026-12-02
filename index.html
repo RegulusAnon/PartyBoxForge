@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#202122">
+  <meta name="description" content="Crie infoboxes de partidos políticos com aparência clássica de enciclopédia, exportação PNG e edição ao vivo.">
+  <title>PartyBox Forge — Editor de infoboxes políticos</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#editor">Ir para o editor</a>
+  <header class="site-header">
+    <div class="brand"><div class="brand-emblem" aria-hidden="true">P</div><div><h1>PartyBox <span>Forge</span></h1><p>Editor de infoboxes políticos · estilo enciclopédico</p></div></div>
+    <div class="header-meta"><span class="status-dot"></span><span id="saveStatus" role="status" aria-live="polite">Pronto para editar</span></div>
+  </header>
+  <nav class="toolbar" aria-label="Ferramentas">
+    <label class="tool-presets">Modelo <select id="presetSelect" aria-label="Escolher exemplo"><option value="aurora">Partido da Aurora</option><option value="union">União Federal</option><option value="ecology">Aliança Verde</option><option value="empty">Em branco</option></select></label>
+    <div class="toolbar-divider" aria-hidden="true"></div>
+    <button id="undoBtn" title="Desfazer (Ctrl+Z)" type="button">↶ <span>Desfazer</span></button>
+    <button id="redoBtn" title="Refazer (Ctrl+Y)" type="button">↷ <span>Refazer</span></button>
+    <button id="clearBtn" title="Limpar todos os campos" type="button">Limpar</button>
+    <div class="toolbar-divider" aria-hidden="true"></div>
+    <button id="jsonExportBtn" type="button">Exportar JSON</button>
+    <button id="jsonImportBtn" type="button">Importar JSON</button>
+    <button id="htmlBtn" type="button">Copiar HTML</button>
+    <button id="shareBtn" type="button">Compartilhar link</button>
+    <button id="pngBtn" class="primary" type="button">↓ Exportar PNG (3×)</button>
+    <input id="jsonFileInput" type="file" accept="application/json,.json" hidden>
+  </nav>
+  <main class="workspace">
+    <section id="editor" class="panel editor-panel" aria-labelledby="editTitle">
+      <div class="panel-heading"><div><h2 id="editTitle">Personalização</h2><p>Edite os campos. As alterações aparecem imediatamente.</p></div><span class="pill">EDITOR</span></div>
+      <div class="editor-scroll" id="editorContent"></div>
+    </section>
+    <section class="panel preview-panel" aria-labelledby="previewTitle">
+      <div class="panel-heading preview-heading"><div><h2 id="previewTitle">Pré-visualização ao vivo</h2><p>Dimensões e aparência de uma infobox clássica.</p></div><span class="pill live-pill">● AO VIVO</span></div>
+      <div class="preview-stage"><div id="infoboxMount" aria-live="off"></div></div>
+      <footer class="preview-footer"><p>Captura gerada diretamente da pré-visualização em alta resolução. <strong>Powered by Patheon Team</strong></p></footer>
+    </section>
+  </main>
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>
