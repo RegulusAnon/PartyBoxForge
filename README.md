@@ -1,6 +1,6 @@
 # PartyBox Forge
 
-**Editor estático de infoboxes de partidos políticos**, com a aparência das caixas clássicas de uma enciclopédia colaborativa. Inspirado pelo [PartyBox](https://theameliamay.github.io/PartyBox/), mas construído do zero para personalização extensiva, funcionamento local e exportação sem serviços de terceiros.
+**Editor estático de infoboxes de partidos políticos**, com a aparência das caixas clássicas de uma enciclopédia colaborativa. Construído do zero para personalização extensiva, funcionamento local e exportação sem serviços de terceiros.
 
 > **Projeto independente:** não é afiliado, licenciado ou endossado pela Wikipédia ou pela Wikimedia Foundation. O projeto não utiliza logotipos, marcas ou código desses serviços. Os exemplos pré-instalados são **fictícios**.
 
@@ -13,15 +13,6 @@
 5. Clique em **Exportar PNG (3×)** para obter um arquivo PNG de alta resolução.
 
 > A interface, os dados, os presets, a exportação e a importação não exigem conexão. Apenas imagens fornecidas por URL externa exigem rede. Logotipos enviados como arquivos locais são incorporados como Data URLs e também funcionam offline.
-
-## Publicar gratuitamente via GitHub Pages
-
-1. No [GitHub](https://github.com), crie um repositório, por exemplo `partybox-forge`.
-2. Faça upload do conteúdo desta pasta diretamente **na raiz do repositório**: `index.html`, `style.css`, `script.js` e `README.md`.
-3. Abra **Settings → Pages**.
-4. Em **Build and deployment**, escolha **Deploy from a branch**.
-5. Selecione a branch `main` e a pasta `/ (root)`, depois **Save**.
-6. Acesse `https://SEU_USUARIO.github.io/partybox-forge/` quando a publicação terminar.
 
 Não são necessários Actions personalizados, Node.js, API, banco de dados, dependências npm ou servidor próprio.
 
